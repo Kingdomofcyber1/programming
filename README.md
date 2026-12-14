@@ -6,7 +6,7 @@ Programming study notes and HTML review pages by Ali Zahran, including Python ex
 
 - [Index](index.html)
 - [Programming](Programming.html)
-- [Programming Review](Programming%20Review%20(1).html)
+- [Programming Review](Programming%20Review%20%20(1).html)
 
 ## Website
 
